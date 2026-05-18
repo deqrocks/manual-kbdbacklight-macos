@@ -38,7 +38,7 @@ At minimum, this restores a functional manually controlled keyboard backlight.
 
 ## Install Homebrew if you do not already have it
 
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
 ## Install hidapi 
 
